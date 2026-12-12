@@ -1,3 +1,12 @@
+# visiumStitched 1.7.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* `visiumStitched` now uses `cli` and `rlang` for its error, warning, and other
+messages, following the tidyverse style, as done in `biocthis` for
+<https://github.com/lcolladotor/biocthis/issues/47>. Errors about missing
+columns or files now list which ones are missing.
+
 # visiumStitched 1.7.1
 
 MINOR IMPROVEMENTS
