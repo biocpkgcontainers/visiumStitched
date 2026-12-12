@@ -65,5 +65,6 @@ Imports:
     xml2
 biocViews: Software, Spatial, Transcriptomics, Transcription, GeneExpression,
     Visualization, DataImport
-URL: https://github.com/LieberInstitute/visiumStitched
+URL: https://github.com/LieberInstitute/visiumStitched,
+    https://research.libd.org/visiumStitched/
 BugReports: https://support.bioconductor.org/tag/visiumStitched
